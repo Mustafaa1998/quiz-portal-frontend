@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -71,3 +72,7 @@ export default defineConfig([
   },
 ])
 ```
+=======
+# quiz-portal-frontend
+Frontend for a Quiz Portal built with React, featuring interactive UI, quiz attempts, and real-time score tracking.
+>>>>>>> ca12fe3f2af45886c3a9dcc7f0d01fe98234543e
