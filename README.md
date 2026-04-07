@@ -1,78 +1,70 @@
-<<<<<<< HEAD
-# React + TypeScript + Vite
+# Quiz Portal Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Frontend for a Quiz Portal built using React and TypeScript. This application provides an interactive user interface for quiz attempts, score tracking, and seamless backend integration.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Responsive user interface
+- Quiz attempt functionality
+- User authentication screens
+- Score tracking
+- Backend API integration
+- Clean and interactive design
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Project Structure
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```text
+src/
+ ├── components/
+ ├── pages/
+ ├── services/
+ ├── store/
+ ├── types/
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Installation & Setup
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 1. Clone the repository
+```bash
+git clone https://github.com/Mustafaa1998/quiz-portal-frontend.git
 ```
-=======
-# quiz-portal-frontend
-Frontend for a Quiz Portal built with React, featuring interactive UI, quiz attempts, and real-time score tracking.
->>>>>>> ca12fe3f2af45886c3a9dcc7f0d01fe98234543e
+
+### 2. Install dependencies
+```bash
+npm install
+```
+
+### 3. Run the application
+```bash
+npm run dev
+```
+
+---
+
+## API Endpoints (Sample)
+- POST /auth/register — Register user
+- POST /auth/login — Login user
+- GET /quiz — Get all quizzes
+- POST /quiz — Create quiz
+- POST /quiz/start — Start attempt
+- POST /quiz/submit — Submit answers
+
+## Author
+**Muhammad Mustafa**  
+📧 mustafasaleem1998@gmail.com  
+🔗 linkedin.com/in/muhammad-mustafa-169282188
